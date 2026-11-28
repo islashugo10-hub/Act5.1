@@ -1,7 +1,7 @@
 /*
  * Actividad: Tabla hash con direccionamiento abierto (prueba lineal)
- * Autor: Jaime Hugo Islas Trujillo
- * Matricula: A01821293
+ * Autor: Jaime Hugo Islas Trujillo , Francisco Xavier Olivos Barranco
+ * Matricula: A01821293 ,A01820288 
  *
  * Tabla de tamano 97 que almacena autos (placa, marca, modelo, anio).
  * Llave: placa. Funcion hash: suma de codigos ASCII de la placa % 97.
